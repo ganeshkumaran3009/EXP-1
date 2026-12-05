@@ -1,10 +1,4 @@
-## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name** |Souraby P | **Reg. No.:** | 26016989 |
-|---|---|---|---|
-| **Date:** |05/12/2026 | **Batch / Section:** |260DJ084 |
-
----
 
 ## AIM
 
