@@ -2,7 +2,7 @@
 
 | **Name: Ganesh Kumaran R T** | | **Reg. No.:26018170** | |
 |---|---|---|---|
-| **Date:06.12.2026** | | **Batch / Section:26ODJ153** | |
+| **Date:05.12.2026** | | **Batch / Section:26ODJ153** | |
 
 ---
 
